@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>業務効率化・コスト削減のAI顧問 | Kaitai AI Partner</title>
+    <meta
+      name="description"
+      content="人を増やす前に、AI・システムで減らせる作業を整理するAI顧問サービス。既存ツール導入から専用システム作成、月額料金の一部を活用した開発費充当枠まで対応。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="業務改善パートナー トップへ">
+        <span class="brand-mark">K</span>
+        <span>
+          <strong>Kaitai AI Partner</strong>
+          <small>業務改善・AI活用支援</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主要ナビゲーション">
+        <a href="#compare">導入比較</a>
+        <a href="#examples">業務例</a>
+        <a href="#plans">料金</a>
+        <a href="#flow">進め方</a>
+        <a href="#faq">Q&A</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost" href="assets/company-guide.html">
+          <i data-lucide="download" aria-hidden="true"></i>
+          資料DL
+        </a>
+        <a class="btn btn-primary" href="#contact">
+          <i data-lucide="phone-call" aria-hidden="true"></i>
+          無料診断
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-scene" aria-hidden="true">
+          <div class="scene-board board-main">
+            <span class="scene-label">業務の見える化</span>
+            <div class="scene-row strong"></div>
+            <div class="scene-row"></div>
+            <div class="scene-row short"></div>
+            <div class="mini-chart">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <div class="scene-board board-sub">
+            <span class="scene-label">改善リスト</span>
+            <div class="scene-check"></div>
+            <div class="scene-check"></div>
+            <div class="scene-check muted"></div>
+          </div>
+          <div class="scene-strip">
+            <span>相談</span>
+            <span>整理</span>
+            <span>構築</span>
+            <span>定着</span>
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow">業務効率化・コスト削減を相談できるAI顧問</p>
+          <h1 id="hero-title">人を増やす前に、AI・システムで減らせる作業を見直しませんか？</h1>
+          <p class="hero-lead">
+            AI顧問として貴社の業務を確認し、AI化・自動化・システム化できる作業を整理します。
+            既存ツールで対応できる場合は低コストで導入し、必要な仕組みがない場合は専用システムの作成まで対応します。
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-large" href="#contact">
+              <i data-lucide="calendar-check" aria-hidden="true"></i>
+              無料診断を相談する
+            </a>
+            <a class="btn btn-secondary btn-large" href="#contact">
+              <i data-lucide="line-chart" aria-hidden="true"></i>
+              コスト削減できる業務を相談する
+            </a>
+          </div>
+          <dl class="hero-facts" aria-label="サービス概要">
+            <div>
+              <dt>まず確認</dt>
+              <dd>無料診断</dd>
+            </div>
+            <div>
+              <dt>AI顧問</dt>
+              <dd>月額10万円</dd>
+            </div>
+            <div>
+              <dt>専用システム</dt>
+              <dd>作成対応</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section intro-band" aria-labelledby="intro-title">
+        <div class="container two-column">
+          <div>
+            <p class="section-kicker">サービスの考え方</p>
+            <h2 id="intro-title">決まったシステムを売るのではなく、貴社に合う改善策を一緒に作ります。</h2>
+          </div>
+          <div class="lead-stack">
+            <p>
+              弊社のAI顧問サービスは、特定のシステムを導入して終わりではありません。
+              まずは貴社の業務内容を確認し、どの作業をAI化・自動化・システム化すればコスト削減につながるかを整理します。
+            </p>
+            <p>
+              既存ツールで対応できる場合は、できるだけ費用を抑えて導入を支援します。
+              既存ツールでは対応できない場合は、貴社専用のシステム作成にも対応可能です。
+            </p>
+            <div class="signal-list">
+              <span>事務作業</span>
+              <span>見積・請求</span>
+              <span>報告書</span>
+              <span>入力作業</span>
+              <span>問い合わせ対応</span>
+              <span>独自業務の仕組み化</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="compare" aria-labelledby="compare-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-kicker">AI導入方法の比較</p>
+            <h2 id="compare-title">採用・講習会・外部伴走、どれが今の会社に合うか。</h2>
+            <p>
+              専任人材を抱える前に、必要な分だけ外から入れることで、固定費を抑えながら現場の成果を確認できます。
+            </p>
+          </div>
+
+          <div class="comparison-table" role="table" aria-label="AI導入方法の比較表">
+            <div class="compare-row compare-heading" role="row">
+              <div role="columnheader">導入方法</div>
+              <div role="columnheader">向いている会社</div>
+              <div role="columnheader">初動の速さ</div>
+              <div role="columnheader">会社側の負担</div>
+              <div role="columnheader">注意点</div>
+            </div>
+            <div class="compare-row" role="row">
+              <div role="cell"><strong>自社でエンジニア採用</strong></div>
+              <div role="cell">継続的に開発したい会社</div>
+              <div role="cell">採用後から</div>
+              <div role="cell">採用費・固定給・評価体制</div>
+              <div role="cell">採用難易度が高く、業務理解まで時間がかかる</div>
+            </div>
+            <div class="compare-row" role="row">
+              <div role="cell"><strong>AIに詳しい人を採用</strong></div>
+              <div role="cell">社内に推進役を置きたい会社</div>
+              <div role="cell">数か月単位</div>
+              <div role="cell">採用と役割設計</div>
+              <div role="cell">実装までできる人材か見極めが必要</div>
+            </div>
+            <div class="compare-row" role="row">
+              <div role="cell"><strong>講習会を依頼</strong></div>
+              <div role="cell">全社の基礎理解を揃えたい会社</div>
+              <div role="cell">早い</div>
+              <div role="cell">受講時間の確保</div>
+              <div role="cell">学んだ後の業務反映が止まりやすい</div>
+            </div>
+            <div class="compare-row recommended" role="row">
+              <div role="cell">
+                <span class="badge">おすすめ</span>
+                <strong>社外AI担当として伴走</strong>
+              </div>
+              <div role="cell">人を増やす前に減らせる作業を見直したい会社</div>
+              <div role="cell">初回相談から開始</div>
+              <div role="cell">業務確認、既存ツール導入、必要に応じた専用システム作成</div>
+              <div role="cell">押し売りではなく、業務内容に合わせてご提案します</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" aria-labelledby="value-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-kicker">できること</p>
+            <h2 id="value-title">相談だけで終わらせず、業務が回る形まで作ります。</h2>
+          </div>
+          <div class="value-grid">
+            <article class="value-item">
+              <span class="item-number">01</span>
+              <h3>業務整理</h3>
+              <p>現場の作業を棚卸しし、時間がかかる作業、ミスが出やすい作業、減らせる作業を分けます。</p>
+            </article>
+            <article class="value-item">
+              <span class="item-number">02</span>
+              <h3>既存ツールの導入支援</h3>
+              <p>既存ツールで対応できる場合は、できるだけ費用を抑えて導入・運用開始まで支援します。</p>
+            </article>
+            <article class="value-item">
+              <span class="item-number">03</span>
+              <h3>専用システム作成</h3>
+              <p>市販ツールでは対応しきれない独自業務は、貴社の業務内容に合わせて作成します。</p>
+            </article>
+            <article class="value-item">
+              <span class="item-number">04</span>
+              <h3>継続相談</h3>
+              <p>導入後も「次に何を改善するか」「どの作業を削減できるか」を毎月相談できます。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="examples" aria-labelledby="examples-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-kicker">効率化できる業務例</p>
+            <h2 id="examples-title">例えば、こんな業務を効率化できます。</h2>
+            <p>事務作業から独自業務まで、手作業が多いところから整理します。</p>
+          </div>
+          <div class="task-grid">
+            <article><i data-lucide="file-text" aria-hidden="true"></i><span>見積書、請求書、報告書の作成</span></article>
+            <article><i data-lucide="users" aria-hidden="true"></i><span>顧客情報や営業進捗の管理</span></article>
+            <article><i data-lucide="calendar-days" aria-hidden="true"></i><span>日報、週報、月報の作成</span></article>
+            <article><i data-lucide="mail-check" aria-hidden="true"></i><span>問い合わせ対応やメール文の作成</span></article>
+            <article><i data-lucide="table-2" aria-hidden="true"></i><span>Excel、スプレッドシートの入力作業</span></article>
+            <article><i data-lucide="workflow" aria-hidden="true"></i><span>社内マニュアルや業務フローの作成</span></article>
+            <article><i data-lucide="megaphone" aria-hidden="true"></i><span>採用原稿、営業文、SNS投稿文の作成</span></article>
+            <article><i data-lucide="repeat-2" aria-hidden="true"></i><span>毎回手作業になっている社内業務</span></article>
+            <article><i data-lucide="settings-2" aria-hidden="true"></i><span>市販ツールでは対応しきれない独自業務のシステム化</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="custom-system" aria-labelledby="custom-system-title">
+        <div class="container custom-system">
+          <div class="section-head">
+            <p class="section-kicker">専用システム作成</p>
+            <h2 id="custom-system-title">必要なシステムがない場合は、専用システムの作成も可能です。</h2>
+          </div>
+          <div class="custom-layout">
+            <div class="custom-copy">
+              <p>
+                「今の業務に合うシステムがない」「市販ツールではやりたいことが実現できない」
+                「外部に開発を依頼すると高額で進められない」場合は、貴社の業務内容に合わせた専用システムの作成も対応可能です。
+              </p>
+              <p>
+                通常、システム開発には大きな初期費用がかかりますが、弊社では顧問契約後の月額料金の一部を
+                開発費充当枠として積み立て、その範囲内でシステム作成に活用できます。
+              </p>
+              <p>
+                充当枠を超える開発が必要な場合は、事前にお見積りのうえ追加費用をご相談いたします。
+                一般的な外部開発会社へ一から依頼するよりも、費用を抑えた形でご提案しやすい仕組みです。
+              </p>
+            </div>
+            <div class="charge-box">
+              <h3>専用システム作成のための開発費充当枠</h3>
+              <ol>
+                <li><strong>月額顧問で業務を理解</strong><span>毎月の相談で、削減できる作業を整理します。</span></li>
+                <li><strong>月額料金の一部を積み立て・活用</strong><span>専用システム作成に使える開発費充当枠として扱います。</span></li>
+                <li><strong>超える場合は事前見積り</strong><span>追加費用が必要な場合は、着手前にご相談します。</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="plans" aria-labelledby="plans-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-kicker">料金プラン</p>
+            <h2 id="plans-title">価格を見せたうえで、合う進め方を選べます。</h2>
+            <p>安さだけではなく、何をやるか・何をやらないかが分かる料金設計です。</p>
+          </div>
+
+          <div class="plan-grid" aria-label="開発プラン">
+            <article class="plan-card">
+              <div class="plan-top">
+                <p class="plan-label">まずは1業務</p>
+                <h3>ライト開発</h3>
+                <p class="price"><span>30</span>万円</p>
+                <small>税別</small>
+              </div>
+              <p>単純な転記・集計・通知など、短期間で効果を見たい方向け。</p>
+              <ul class="check-list">
+                <li>業務ヒアリング</li>
+                <li>小規模な社内ツール</li>
+                <li>フォーム・表計算の自動化</li>
+                <li>納品時の使い方説明</li>
+              </ul>
+              <ul class="minus-list">
+                <li>複数部署をまたぐ大きな設計</li>
+                <li>長期運用の改善会議</li>
+              </ul>
+              <a class="btn btn-outline" href="#contact">30万円プランを相談</a>
+            </article>
+
+            <article class="plan-card featured">
+              <div class="recommended-label">おすすめ</div>
+              <div class="plan-top">
+                <p class="plan-label">現場で使える形へ</p>
+                <h3>標準開発</h3>
+                <p class="price"><span>60</span>万円</p>
+                <small>税別</small>
+              </div>
+              <p>業務フローの整理から入り、複数機能を組み合わせたい方向け。</p>
+              <ul class="check-list">
+                <li>業務整理と改善案の作成</li>
+                <li>顧客・案件・見積などの管理画面</li>
+                <li>通知や入力補助の組み込み</li>
+                <li>初期運用の調整</li>
+              </ul>
+              <ul class="minus-list">
+                <li>大規模な基幹システム移行</li>
+                <li>専任常駐サポート</li>
+              </ul>
+              <a class="btn btn-primary" href="#contact">標準プランを相談</a>
+            </article>
+
+            <article class="plan-card">
+              <div class="plan-top">
+                <p class="plan-label">しっかり導入</p>
+                <h3>本格開発</h3>
+                <p class="price"><span>120</span>万円</p>
+                <small>税別</small>
+              </div>
+              <p>複数画面、権限、外部サービス連携なども含めて整えたい方向け。</p>
+              <ul class="check-list">
+                <li>複数機能の社内システム</li>
+                <li>ユーザー権限の整理</li>
+                <li>外部サービスとの連携</li>
+                <li>運用開始までの設計</li>
+              </ul>
+              <ul class="minus-list">
+                <li>全社刷新レベルの大型開発</li>
+                <li>保守費用は別途相談</li>
+              </ul>
+              <a class="btn btn-outline" href="#contact">120万円プランを相談</a>
+            </article>
+          </div>
+
+          <div class="pricing-note">
+            <div>
+              <p class="section-kicker">料金の補足</p>
+              <h3>初期開発費を抑えやすい仕組み</h3>
+              <p>
+                表示の月額料金には、AI活用・業務改善の顧問サポートが含まれます。
+                また、ご契約後の月額料金の一部を、専用システム作成のための開発費充当枠として積み立て・活用することが可能です。
+              </p>
+              <p>
+                開発内容が充当枠を超える場合は、事前にお見積りのうえ追加費用をご相談いたします。
+              </p>
+            </div>
+            <div class="pricing-note-card">
+              <strong>段階的に作成</strong>
+              <span>
+                一般的なシステム開発のように、最初から大きな初期費用をかけるのではなく、
+                月額顧問料の一部を開発費に充当しながら、必要な仕組みを段階的に作成できます。
+              </span>
+            </div>
+          </div>
+
+          <div class="advisor-plan">
+            <div>
+              <p class="section-kicker">月額顧問</p>
+              <h3>月額10万円で、社外のAI担当に相談できます。</h3>
+              <p>
+                コスト削減につながる可能性がある業務の整理、既存ツールの選定、専用システムが必要かどうかの判断まで、毎月相談できます。
+              </p>
+            </div>
+            <dl class="advisor-list">
+              <div>
+                <dt>含む</dt>
+                <dd>月2回の相談、改善リスト作成、ツール選定、簡単な運用相談</dd>
+              </div>
+              <div>
+                <dt>開発費充当枠</dt>
+                <dd>月額料金の一部を、専用システム作成のために活用できます</dd>
+              </div>
+              <div>
+                <dt>別途相談</dt>
+                <dd>充当枠を超える開発、24時間対応、社内常駐、大規模な資料作成</dd>
+              </div>
+            </dl>
+            <a class="btn btn-secondary" href="#contact">顧問プランを相談</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="flow" aria-labelledby="flow-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-kicker">サービスプロセス</p>
+            <h2 id="flow-title">初回無料相談から、導入後の改善まで。</h2>
+          </div>
+          <div class="flow-line">
+            <article>
+              <span>Step 1</span>
+              <h3>無料診断</h3>
+              <p>今困っている業務、毎月の作業時間、人手が足りない作業を確認します。</p>
+            </article>
+            <article>
+              <span>Step 2</span>
+              <h3>削減できる作業を整理</h3>
+              <p>AI化・自動化・システム化できる作業を分け、進め方を明確にします。</p>
+            </article>
+            <article>
+              <span>Step 3</span>
+              <h3>既存ツールまたは専用作成</h3>
+              <p>既存ツールで対応できる場合は低コストで導入し、必要なら専用システムを作成します。</p>
+            </article>
+            <article>
+              <span>Step 4</span>
+              <h3>運用開始</h3>
+              <p>使い方を共有し、顧問プランで改善と追加相談を続けます。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="voice-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-kicker">導入企業の声</p>
+            <h2 id="voice-title">現場の作業が減ると、次の改善が見えてきます。</h2>
+          </div>
+          <div class="voice-grid">
+            <article class="voice-card">
+              <div class="stars" aria-label="5つ星">★★★★★</div>
+              <h3>見積作成の確認時間が減りました</h3>
+              <p>
+                これまで担当者ごとに作り方が違っていた見積書を整理できました。確認の手戻りが減り、営業側も迷わず入力できています。
+              </p>
+              <footer>建設関連 A社 / 12名</footer>
+            </article>
+            <article class="voice-card">
+              <div class="stars" aria-label="5つ星">★★★★★</div>
+              <h3>相談先があるだけで判断が早くなりました</h3>
+              <p>
+                新しいAIツールを試す前に、どの業務に使うべきか相談できるのが助かります。社内で止まっていた改善案が動き始めました。
+              </p>
+              <footer>広告運用 B社 / 8名</footer>
+            </article>
+            <article class="voice-card">
+              <div class="stars" aria-label="5つ星">★★★★★</div>
+              <h3>問い合わせ対応の下書きが安定しました</h3>
+              <p>
+                よくある問い合わせの返答案を整えたことで、担当者ごとの差が小さくなりました。お客様への返答も早くなっています。
+              </p>
+              <footer>不動産関連 C社 / 25名</footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-kicker">Q&A</p>
+            <h2 id="faq-title">よくある質問を、図で見えるようにしました。</h2>
+          </div>
+          <div class="faq-list">
+            <details open>
+              <summary>AIに詳しくなくても相談できますか？</summary>
+              <div class="faq-body">
+                <p>できます。最初に聞くのは専門知識ではなく、毎日の業務で何に時間がかかっているかです。</p>
+                <div class="mini-flow" aria-label="相談の流れ">
+                  <span>困りごとを聞く</span>
+                  <span>使える場面を絞る</span>
+                  <span>1業務から試す</span>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>決まったシステムを導入するサービスですか？</summary>
+              <div class="faq-body">
+                <p>
+                  いいえ。特定のシステムを売るサービスではありません。まずは貴社の業務を確認し、
+                  既存ツールで対応できるか、AI活用で効率化できるか、専用システムが必要かを整理します。
+                </p>
+                <div class="mini-flow three" aria-label="改善策の整理">
+                  <span>業務確認</span>
+                  <span>既存ツール</span>
+                  <span>専用作成</span>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>自社に合うシステムがない場合はどうなりますか？</summary>
+              <div class="faq-body">
+                <p>既存ツールで対応できない場合は、貴社の業務に合わせた専用システムの作成も可能です。</p>
+                <div class="contact-route" aria-label="専用システム作成までの流れ">
+                  <span>業務を確認</span>
+                  <span>既存ツールを確認</span>
+                  <span>専用システム作成</span>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>専用システムの開発費は別途かかりますか？</summary>
+              <div class="faq-body">
+                <p>
+                  ご契約後の月額料金の一部を、開発費充当枠として積み立て・活用できます。
+                  開発内容がその範囲を超える場合は、事前にお見積りのうえ追加費用をご相談いたします。
+                </p>
+                <div class="scope-map" aria-label="開発費充当枠の考え方">
+                  <div class="scope-in">
+                    <strong>活用できる範囲</strong>
+                    <span>月額料金の一部</span>
+                    <span>段階的な作成</span>
+                  </div>
+                  <div class="scope-out">
+                    <strong>事前相談</strong>
+                    <span>充当枠超過</span>
+                    <span>追加見積り</span>
+                  </div>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>一般的なシステム開発会社に依頼するより安いですか？</summary>
+              <div class="faq-body">
+                <p>
+                  内容によりますが、顧問契約の中で業務理解を進めながら必要な機能を段階的に作るため、
+                  一から外部開発を依頼するよりも費用を抑えやすい場合があります。
+                </p>
+                <div class="month-cycle" aria-label="段階的な開発">
+                  <span>業務理解</span>
+                  <span>優先順位</span>
+                  <span>小さく作成</span>
+                  <span>改善</span>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>まず何を相談すればいいですか？</summary>
+              <div class="faq-body">
+                <p>
+                  時間がかかっている作業、人手が足りない業務、システム化したい作業などをお聞かせください。
+                  無料相談で、削減できそうな業務を整理します。
+                </p>
+                <div class="mini-flow" aria-label="無料相談で聞くこと">
+                  <span>時間がかかる</span>
+                  <span>人手が足りない</span>
+                  <span>システム化したい</span>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>30万円プランではどこまでできますか？</summary>
+              <div class="faq-body">
+                <p>1つの業務に絞った小さな仕組み化が目安です。フォーム集計、通知、簡単な管理画面などが対象です。</p>
+                <div class="scope-map" aria-label="30万円プランの範囲">
+                  <div class="scope-in">
+                    <strong>含む</strong>
+                    <span>入力</span>
+                    <span>集計</span>
+                    <span>通知</span>
+                  </div>
+                  <div class="scope-out">
+                    <strong>別相談</strong>
+                    <span>全社連携</span>
+                    <span>複雑な権限</span>
+                    <span>大量移行</span>
+                  </div>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>導入後はどんな動きになりますか？</summary>
+              <div class="faq-body">
+                <p>作って終わりではなく、使い始めてから出る改善点を整理し、必要なものから直します。</p>
+                <div class="month-cycle" aria-label="導入後の月次サイクル">
+                  <span>定例</span>
+                  <span>課題整理</span>
+                  <span>改善</span>
+                  <span>次回確認</span>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>会社資料をダウンロードした後、すぐ相談できますか？</summary>
+              <div class="faq-body">
+                <p>はい。資料ダウンロード後に、そのままメール相談または無料相談予約へ進める導線を用意しています。</p>
+                <div class="contact-route" aria-label="資料ダウンロード後の導線">
+                  <span>資料DL</span>
+                  <span>メールで相談</span>
+                  <span>30分相談</span>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>講習会だけの依頼もできますか？</summary>
+              <div class="faq-body">
+                <p>できます。ただし、講習だけで終わらせず、翌週から使う業務を1つ決める進め方をおすすめしています。</p>
+                <div class="workshop-visual" aria-label="講習会から業務適用まで">
+                  <div>学ぶ</div>
+                  <div>試す</div>
+                  <div>残す</div>
+                  <div>続ける</div>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>情報漏れや社内ルールが心配です。</summary>
+              <div class="faq-body">
+                <p>使ってよい情報、使わない情報、社内で確認が必要な情報を分けてから始めます。</p>
+                <div class="security-grid" aria-label="情報整理の考え方">
+                  <span>公開情報</span>
+                  <span>社内情報</span>
+                  <span>個人情報</span>
+                  <strong>使い方を分ける</strong>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>補助金の相談はできますか？</summary>
+              <div class="faq-body">
+                <p>申請代行ではありませんが、申請準備に必要な業務整理や資料作成の進め方は相談できます。</p>
+                <div class="mini-flow three" aria-label="補助金準備の流れ">
+                  <span>要件整理</span>
+                  <span>必要資料</span>
+                  <span>専門家連携</span>
+                </div>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-layout">
+          <div class="contact-copy">
+            <p class="section-kicker">資料ダウンロード・無料相談</p>
+            <h2 id="contact-title">人を増やす前に、減らせる作業を30分で整理します。</h2>
+            <p>
+              事務作業、見積書、報告書、入力作業、問い合わせ対応など、時間がかかっている業務をお聞かせください。
+              既存ツールで対応できるか、専用システムが必要かを整理します。
+            </p>
+            <div class="contact-buttons">
+              <a class="btn btn-secondary" href="assets/company-guide.html">
+                <i data-lucide="file-down" aria-hidden="true"></i>
+                会社資料をダウンロード
+              </a>
+              <a class="btn btn-outline light" href="mailto:info@example.com?subject=AI%E6%B4%BB%E7%94%A8%E3%83%BB%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84%E3%81%AE%E7%84%A1%E6%96%99%E7%9B%B8%E8%AB%87">
+                <i data-lucide="mail" aria-hidden="true"></i>
+                メールで相談
+              </a>
+            </div>
+          </div>
+          <form class="contact-form" data-contact-form>
+            <label>
+              会社名
+              <input type="text" name="company" autocomplete="organization" required />
+            </label>
+            <label>
+              お名前
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label>
+              メールアドレス
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label>
+              電話番号
+              <input type="tel" name="tel" autocomplete="tel" />
+            </label>
+            <label class="full">
+              相談したい内容
+              <textarea name="message" rows="5" placeholder="例：見積作成をラクにしたい、入力作業を減らしたい、既存ツールで足りない業務がある" required></textarea>
+            </label>
+            <label class="check full">
+              <input type="checkbox" name="download" />
+              会社資料も確認したい
+            </label>
+            <button class="btn btn-primary btn-large full" type="submit">
+              <i data-lucide="send" aria-hidden="true"></i>
+              無料診断を相談する
+            </button>
+            <p class="form-note" data-form-note>送信すると、入力内容をもとにメール作成画面が開きます。</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Kaitai AI Partner</span>
+        <a href="#top">ページ上部へ</a>
+      </div>
+    </footer>
+  </body>
+</html>
