@@ -8,7 +8,7 @@
       name="description"
       content="人を増やす前に、AI・システムで減らせる作業を整理するAI顧問サービス。既存ツール導入から専用システム作成、月額料金の一部を活用した開発費充当枠まで対応。"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=profile-photo" />
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
     <script src="script.js" defer></script>
   </head>
@@ -25,6 +25,7 @@
         <a href="#compare">導入比較</a>
         <a href="#examples">業務例</a>
         <a href="#plans">料金</a>
+        <a href="company.html">会社案内</a>
         <a href="#flow">進め方</a>
         <a href="#faq">Q&A</a>
       </nav>
@@ -124,6 +125,50 @@
               <span>独自業務の仕組み化</span>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section class="section company-preview" id="company" aria-labelledby="company-preview-title">
+        <div class="container representative-layout">
+          <div class="message-card">
+            <p class="section-kicker">運営会社・代表挨拶</p>
+            <h2 id="company-preview-title">経営、営業、開発、会計を横断して、事業が前に進む仕組みを作ります。</h2>
+            <p>
+              代表の近藤 崇仁は、自治体向け事業、システム開発、新規事業、社内業務改善を横断して担当してきました。
+              経営方針から、営業、開発、外部パートナー連携、運用体制づくりまで、組織に必要な実務を幅広く担っています。
+            </p>
+            <div class="preview-actions">
+              <a class="btn btn-primary" href="company.html">
+                <i data-lucide="building-2" aria-hidden="true"></i>
+                会社案内を見る
+              </a>
+              <a class="btn btn-outline" href="#contact">
+                <i data-lucide="mail" aria-hidden="true"></i>
+                問い合わせる
+              </a>
+            </div>
+          </div>
+          <aside class="profile-card" aria-label="代表プロフィール">
+            <figure class="profile-photo">
+              <img src="assets/takahito-kondo.jpg" alt="近藤 崇仁の顔写真" />
+            </figure>
+            <span class="profile-role">代表取締役</span>
+            <h3>近藤 崇仁</h3>
+            <dl>
+              <div>
+                <dt>学歴</dt>
+                <dd>北海道大学 工学部 情報エレクトロニクス学科 卒業</dd>
+              </div>
+              <div>
+                <dt>役職</dt>
+                <dd>株式会社かいたい 代表取締役<br />株式会社あるやうむ 副代表</dd>
+              </div>
+              <div>
+                <dt>得意領域</dt>
+                <dd>経営、営業、開発、会計を取りまとめた仕組みづくり</dd>
+              </div>
+            </dl>
+          </aside>
         </div>
       </section>
 
@@ -686,7 +731,11 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <span>Kaitai AI Partner</span>
-        <a href="#top">ページ上部へ</a>
+        <div class="footer-links">
+          <a href="company.html">会社案内</a>
+          <a href="#contact">お問い合わせ</a>
+          <a href="#top">ページ上部へ</a>
+        </div>
       </div>
     </footer>
   </body>

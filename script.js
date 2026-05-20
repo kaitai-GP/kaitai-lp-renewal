@@ -12,6 +12,8 @@ const setupForm = () => {
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     const data = new FormData(form);
+    const subject = form.dataset.mailSubject || "AI顧問・業務効率化の無料診断";
+    const heading = form.dataset.mailHeading || "無料診断の申し込み";
     const company = data.get("company") || "";
     const name = data.get("name") || "";
     const email = data.get("email") || "";
@@ -20,7 +22,7 @@ const setupForm = () => {
     const wantsGuide = data.get("download") ? "希望する" : "希望しない";
 
     const body = [
-      "無料診断の申し込み",
+      heading,
       "",
       `会社名: ${company}`,
       `お名前: ${name}`,
@@ -32,7 +34,7 @@ const setupForm = () => {
       message,
     ].join("\n");
 
-    const mailto = `mailto:info@example.com?subject=${encodeURIComponent("AI顧問・業務効率化の無料診断")}&body=${encodeURIComponent(body)}`;
+    const mailto = `mailto:info@example.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     window.location.href = mailto;
 
     if (note) {

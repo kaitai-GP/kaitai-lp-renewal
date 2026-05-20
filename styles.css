@@ -470,6 +470,246 @@ h3 {
   box-shadow: 0 6px 16px rgba(30, 41, 45, 0.04);
 }
 
+.company-preview {
+  background: var(--paper);
+}
+
+.representative-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.72fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.message-card,
+.profile-card,
+.company-hero-panel,
+.business-card,
+.company-table {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 12px 26px rgba(30, 41, 45, 0.05);
+}
+
+.message-card {
+  padding: 32px;
+  background: #fbfffd;
+}
+
+.message-card h2 {
+  margin-bottom: 18px;
+}
+
+.message-card p {
+  color: var(--muted);
+}
+
+.preview-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.profile-card {
+  padding: 28px;
+  background: #fffdf7;
+  border-color: #ecd9a4;
+}
+
+.profile-photo {
+  width: 156px;
+  height: 156px;
+  margin: 0 0 20px;
+  overflow: hidden;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  background: var(--mint);
+  box-shadow: 0 14px 28px rgba(30, 41, 45, 0.12);
+}
+
+.profile-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 43% 26%;
+  transform: scale(1.45);
+  transform-origin: 42% 28%;
+}
+
+.profile-role,
+.panel-label {
+  display: inline-flex;
+  width: fit-content;
+  margin-bottom: 14px;
+  padding: 4px 9px;
+  color: var(--ink);
+  background: var(--amber);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.profile-card h3 {
+  font-size: 30px;
+}
+
+.profile-card dl {
+  display: grid;
+  gap: 0;
+  margin: 22px 0 0;
+}
+
+.profile-card dl div {
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  gap: 14px;
+  padding: 16px 0;
+  border-top: 1px solid #ecd9a4;
+}
+
+.profile-card dt {
+  color: var(--teal-dark);
+  font-weight: 900;
+}
+
+.profile-card dd {
+  margin: 0;
+  color: var(--muted);
+}
+
+.company-hero {
+  padding: 128px clamp(20px, 5vw, 72px) 76px;
+  background:
+    linear-gradient(90deg, #eef7f1 0%, #eef7f1 55%, #fffdf7 55%, #fffdf7 100%);
+  border-bottom: 1px solid var(--line);
+}
+
+.company-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(340px, 0.62fr);
+  gap: 42px;
+  align-items: center;
+}
+
+.company-hero-copy h1 {
+  max-width: 760px;
+  margin: 0;
+  font-size: clamp(38px, 5.2vw, 64px);
+  line-height: 1.08;
+  letter-spacing: 0;
+}
+
+.company-hero-panel {
+  padding: 28px;
+}
+
+.panel-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.panel-grid span {
+  display: grid;
+  place-items: center;
+  min-height: 82px;
+  padding: 14px;
+  text-align: center;
+  color: #fff;
+  background: var(--teal-dark);
+  border-radius: 8px;
+  font-weight: 900;
+}
+
+.panel-grid span:nth-child(2) {
+  background: var(--teal);
+}
+
+.panel-grid span:nth-child(3) {
+  color: var(--ink);
+  background: var(--amber);
+}
+
+.panel-grid span:nth-child(4) {
+  color: var(--ink);
+  background: var(--mint-strong);
+}
+
+.company-hero-panel p,
+.business-card p {
+  color: var(--muted);
+  margin-bottom: 0;
+}
+
+.business-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.business-card {
+  position: relative;
+  padding: 26px;
+  overflow: hidden;
+}
+
+.business-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 5px;
+  background: var(--teal);
+}
+
+.business-card svg {
+  width: 28px;
+  height: 28px;
+  margin-bottom: 22px;
+  color: var(--teal);
+}
+
+.outline-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.42fr) minmax(0, 1fr);
+  gap: 34px;
+  align-items: start;
+}
+
+.company-table {
+  margin: 0;
+  overflow: hidden;
+}
+
+.company-table div {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  border-top: 1px solid var(--line);
+}
+
+.company-table div:first-child {
+  border-top: 0;
+}
+
+.company-table dt,
+.company-table dd {
+  padding: 18px;
+}
+
+.company-table dt {
+  color: #fff;
+  background: var(--teal-dark);
+  font-weight: 900;
+}
+
+.company-table dd {
+  margin: 0;
+  color: var(--muted);
+  background: #fff;
+}
+
 .comparison-table {
   overflow: hidden;
   border: 1px solid var(--line);
@@ -1120,6 +1360,39 @@ details[open] summary::after {
   color: #fff;
 }
 
+.contact-direct {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.contact-direct a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.contact-direct svg {
+  width: 22px;
+  height: 22px;
+  color: var(--amber);
+  flex: 0 0 auto;
+}
+
+.contact-direct strong,
+.contact-direct small {
+  display: block;
+}
+
+.contact-direct small {
+  color: rgba(255, 255, 255, 0.72);
+}
+
 .contact-form {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1199,6 +1472,12 @@ details[open] summary::after {
   color: var(--amber);
 }
 
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
 @media (max-width: 1040px) {
   .nav {
     display: none;
@@ -1213,7 +1492,10 @@ details[open] summary::after {
   .contact-layout,
   .advisor-plan,
   .custom-layout,
-  .pricing-note {
+  .pricing-note,
+  .company-hero-grid,
+  .representative-layout,
+  .outline-layout {
     grid-template-columns: 1fr;
   }
 
@@ -1222,7 +1504,8 @@ details[open] summary::after {
   }
 
   .value-grid,
-  .flow-line {
+  .flow-line,
+  .business-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -1285,6 +1568,15 @@ details[open] summary::after {
     background: #eef7f1;
   }
 
+  .company-hero {
+    padding: 42px 18px 34px;
+    background: #eef7f1;
+  }
+
+  .company-hero-copy h1 {
+    font-size: 34px;
+  }
+
   .hero-scene {
     position: relative;
     inset: auto;
@@ -1341,8 +1633,18 @@ details[open] summary::after {
   .scope-map,
   .month-cycle,
   .workshop-visual,
-  .security-grid {
+  .security-grid,
+  .business-grid,
+  .panel-grid,
+  .company-table div,
+  .profile-card dl div {
     grid-template-columns: 1fr;
+  }
+
+  .message-card,
+  .profile-card,
+  .company-hero-panel {
+    padding: 22px;
   }
 
   .hero-facts {
@@ -1377,6 +1679,11 @@ details[open] summary::after {
 
   .contact-form {
     padding: 18px;
+  }
+
+  .company-table dt,
+  .company-table dd {
+    padding: 14px 16px;
   }
 
   .footer-inner {
